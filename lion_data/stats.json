@@ -1,9 +1,9 @@
 {
-  "dna_hash": "93eed13e3c2d47d2",
+  "dna_hash": "e2bcd7b3e6c3c51a",
   "generation": 2,
   "age_days": 0,
-  "mutation_count": 67,
-  "rarity_score": 35.0,
+  "mutation_count": 68,
+  "rarity_score": 33.33333333333333,
   "parent_id": "e0e7c0e4c8f4ea20",
   "traits": {
     "body_color": {
@@ -11,8 +11,8 @@
       "rarity": "uncommon"
     },
     "face_expression": {
-      "value": "cool",
-      "rarity": "uncommon"
+      "value": "curious",
+      "rarity": "common"
     },
     "accessory": {
       "value": "bow",
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-01T15:16:08.819801"
+  "last_updated": "2026-12-02T20:57:31.851474"
 }
