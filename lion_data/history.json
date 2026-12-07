@@ -6191,6 +6191,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: background: underwater \u2192 beach"
+    },
+    {
+      "timestamp": "2026-12-07T07:18:19.887435",
+      "dna_hash": "d8b8a1e4dbbd5bce",
+      "generation": 2,
+      "mutation_count": 71,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "copper",
+        "face_expression": "curious",
+        "accessory": "bandana",
+        "pattern": "cosmic_dust",
+        "background": "city",
+        "special": "none"
+      },
+      "story": "Your lion evolved! Changes: accessory: bow \u2192 bandana, background: beach \u2192 city"
     }
   ]
 }
