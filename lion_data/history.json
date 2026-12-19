@@ -6383,6 +6383,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: pattern: quantum \u2192 aurora"
+    },
+    {
+      "timestamp": "2026-12-19T04:37:33.631254",
+      "dna_hash": "a24fa96f47be5c15",
+      "generation": 2,
+      "mutation_count": 79,
+      "rarity_score": 26.666666666666668,
+      "traits": {
+        "body_color": "copper",
+        "face_expression": "curious",
+        "accessory": "none",
+        "pattern": "aurora",
+        "background": "blue_sky",
+        "special": "none"
+      },
+      "story": "Your lion evolved! Changes: accessory: bow \u2192 none"
     }
   ]
 }
