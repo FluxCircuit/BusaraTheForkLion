@@ -6431,6 +6431,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: body_color: copper \u2192 purple"
+    },
+    {
+      "timestamp": "2026-12-22T06:07:15.445235",
+      "dna_hash": "767d6de4fb397ae7",
+      "generation": 2,
+      "mutation_count": 81,
+      "rarity_score": 31.666666666666664,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "curious",
+        "accessory": "none",
+        "pattern": "quantum",
+        "background": "blue_sky",
+        "special": "none"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
