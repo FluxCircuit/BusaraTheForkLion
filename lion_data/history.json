@@ -6511,6 +6511,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: face_expression: curious \u2192 sleepy"
+    },
+    {
+      "timestamp": "2026-12-27T05:03:28.167824",
+      "dna_hash": "0922d1a000bd0e36",
+      "generation": 2,
+      "mutation_count": 86,
+      "rarity_score": 33.33333333333333,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "curious",
+        "accessory": "monocle",
+        "pattern": "void",
+        "background": "blue_sky",
+        "special": "none"
+      },
+      "story": "Your lion evolved! Changes: face_expression: sleepy \u2192 curious, accessory: none \u2192 monocle"
     }
   ]
 }
