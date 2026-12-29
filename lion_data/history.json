@@ -6543,6 +6543,22 @@
         "special": "none"
       },
       "story": "Your lion evolved! Changes: pattern: void \u2192 nebula"
+    },
+    {
+      "timestamp": "2026-12-29T06:37:28.449699",
+      "dna_hash": "e0e0ca50ecd4f51b",
+      "generation": 2,
+      "mutation_count": 87,
+      "rarity_score": 25.0,
+      "traits": {
+        "body_color": "purple",
+        "face_expression": "curious",
+        "accessory": "monocle",
+        "pattern": "nebula",
+        "background": "blue_sky",
+        "special": "none"
+      },
+      "story": "Your lion rested today. No visible changes."
     }
   ]
 }
